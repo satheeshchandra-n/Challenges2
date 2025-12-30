@@ -1,0 +1,31 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Account",
+                "referenceId": "AccountRef1"
+            },
+             "Name": "Ben Johnson",
+
+            "RecordTypeId": "012d2000007PmeHAAS"
+        },
+        {
+            "attributes": {
+                "type": "Account",
+                "referenceId": "AccountRef2"
+            },
+            "Name": "Maria Lee",
+            "RecordTypeId": "012d2000007PmeHAAS"
+        }
+        ,
+        {
+            "attributes": {
+                "type": "Account",
+                "referenceId": "AccountRef3"
+            },
+            "Name": "Julia Thomas",
+        
+            "RecordTypeId": "012d2000007PmeHAAS"
+        }
+    ]
+}
